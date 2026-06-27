@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #FAFAF8;
+  color: #1C1917;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+img { display: block; max-width: 100%; }
+button { font-family: inherit; }
+a { color: inherit; }
+
+/* Desktop-only nav */
+@media (max-width: 768px) {
+  .desktop-nav-link,
+  .desktop-cta { display: none !important; }
+  .mobile-header-actions { display: flex !important; }
+}
+
+/* Hero grid responsive */
+@media (max-width: 780px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+    padding-top: 80px !important;
+  }
+  .hero-visual { order: -1; }
+  .hero-visual > div { width: 260px !important; height: 260px !important; }
+  .hero-visual > div > div:first-child { width: 230px !important; height: 230px !important; }
+}
+
+/* Find Us responsive */
+@media (max-width: 700px) {
+  .findus-grid { grid-template-columns: 1fr !important; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #F5F3F0; }
+::-webkit-scrollbar-thumb { background: #D6D3D1; border-radius: 3px; }
